@@ -17,6 +17,7 @@ listas de materiales, archivos de fabricación y el protocolo de comunicación.
 | `gateway-v6.0/` | `esquema_gateway_v6.0.pdf` | Esquema completo, 6 hojas |
 | | `bom_gateway_v6.0.csv` | Lista de materiales: placa, zócalos y módulos |
 | | `montaje.md` | Montaje, conexiones y reparación |
+| | `armado_ilustrado_gateway_v6.0.pdf` | Armado paso a paso en historieta, para talleres y principiantes. Ilustración orientativa: para ubicar las piezas, usar `montaje.md` y la imagen de la placa |
 | | `gerbers/` | Archivos de fabricación de la placa (Gerber y taladros) |
 | | `netlist_gateway_v6.0.net` | Netlist de KiCad 9 |
 | | `imagenes/` | Vista 3D de la placa |
