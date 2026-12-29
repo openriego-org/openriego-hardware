@@ -1,0 +1,267 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "4945cf5b-de69-4c43-bf49-62fd15190783")
+	(paper "A3")
+	(title_block
+		(title "OpenRiego Gateway v6.0 - Hoja RAIZ")
+		(date "2026-08-18")
+		(rev "6.0")
+		(company "CMOS Electronica - Camiri")
+		(comment 1 "Hoja raiz: solo simbolos de hoja jerarquica, sin componentes propios")
+	)
+	(lib_symbols)
+	(sheet
+		(at 25.4 25.4)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ccb6612a-78af-460e-b1a7-a71319fa7140")
+		(property "Sheetname" "MCU"
+			(at 25.4 24.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "2_mcu.kicad_sch"
+			(at 25.4 51.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "1")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90.0 25.4)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9c84d9e1-e6fc-44d8-9df6-c59462bcf204")
+		(property "Sheetname" "I2C_RTC_SD"
+			(at 90.0 24.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "3_i2c_rtc_sd.kicad_sch"
+			(at 90.0 51.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.6 25.4)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fc090ca2-3727-450c-aa1e-66be87abb28e")
+		(property "Sheetname" "VALVULAS"
+			(at 154.6 24.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "4_valvulas.kicad_sch"
+			(at 154.6 51.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 219.2 25.4)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3837a83a-8c70-4d66-a1e3-d7300bc481bf")
+		(property "Sheetname" "POTENCIA"
+			(at 219.2 24.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "5_potencia.kicad_sch"
+			(at 219.2 51.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 76.2)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "eba56832-31e2-43fe-b149-a08cd4f4595a")
+		(property "Sheetname" "LORA_NEOPIXEL"
+			(at 25.4 75.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "6_lora_neopixel.kicad_sch"
+			(at 25.4 102.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90 76.2)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0832f07e-5d0c-43b0-a324-1513f92861ca")
+		(property "Sheetname" "ALIMENTACION"
+			(at 90 75.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "1_alimentacion.kicad_sch"
+			(at 90 102.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Openriego_Gateway"
+				(path "/4945cf5b-de69-4c43-bf49-62fd15190783"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
